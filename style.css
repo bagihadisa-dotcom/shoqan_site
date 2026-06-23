@@ -1,0 +1,153 @@
+/* Жалпы стильдер */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f7fa;
+    color: #2c3e50;
+}
+
+.container {
+    max-width: 960px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* Хедер (Жоғарғы бөлім) */
+header {
+    background-color: #1a252f;
+    color: #fff;
+    padding: 35px 0;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.6rem;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    font-style: italic;
+    color: #3498db;
+    margin-top: 5px;
+    font-size: 1.1rem;
+}
+
+/* Мәзір (Навигация) */
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0 0 0;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 8px 16px;
+    transition: 0.3s ease;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    color: #fff;
+    background-color: #3498db;
+}
+
+/* Басты блок және сурет */
+.hero {
+    text-align: center;
+    margin: 40px 0;
+    background: #fff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.profile-img {
+    max-width: 220px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+    margin-bottom: 20px;
+}
+
+.intro-text {
+    font-size: 1.15rem;
+    max-width: 800px;
+    margin: auto;
+    color: #34495e;
+}
+
+/* Мазмұндық бөлімдер */
+.content-section {
+    background: #fff;
+    padding: 30px;
+    margin: 25px 0;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.content-section h2 {
+    color: #1a252f;
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 10px;
+    margin-top: 0;
+    font-size: 1.6rem;
+}
+
+.content-section p {
+    font-size: 1.05rem;
+    color: #555;
+}
+
+.content-section ul {
+    padding-left: 20px;
+}
+
+.content-section li {
+    margin-bottom: 12px;
+    font-size: 1.05rem;
+}
+
+/* Кесте стилі (Еңбектері бөлімі үшін) */
+.works-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 1rem;
+}
+
+.works-table th, .works-table td {
+    border: 1px solid #ddd;
+    padding: 12px 15px;
+    text-align: left;
+}
+
+.works-table th {
+    background-color: #3498db;
+    color: white;
+}
+
+.works-table tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+.works-table tr:hover {
+    background-color: #f1f1f1;
+}
+
+/* Футер */
+footer {
+    background-color: #1a252f;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 50px;
+    font-size: 1rem;
+}
